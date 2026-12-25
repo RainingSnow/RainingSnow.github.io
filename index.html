@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牧題 MuTi：職安乙級（乙安、勞安）術科題庫 App</title>
+<meta name="description" content="牧題 MuTi 是給準備「職業安全衛生管理乙級」（俗稱乙安、勞安）術科的考生練習用的 Android App：八種題型、100 分鐘模擬考、計算機與小畫家、錯題本。免費下載，含廣告。">
+<link rel="canonical" href="https://rainingsnow.github.io/">
+<link rel="icon" type="image/png" sizes="48x48" href="/images/icon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192.png">
+<meta name="theme-color" content="#2F6B4F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="牧題 MuTi">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://rainingsnow.github.io/">
+<meta property="og:title" content="牧題 MuTi：職安乙級術科題庫 App">
+<meta property="og:description" content="職業安全衛生管理乙級術科練習：八種題型、100 分鐘模擬考、計算機與小畫家，錯題自動收進錯題本。">
+<meta property="og:image" content="https://rainingsnow.github.io/images/share-1024x500.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"牧題 MuTi","alternateName":["牧題","MuTi"],"url":"https://rainingsnow.github.io/","inLanguage":"zh-Hant-TW"}
+</script>
+<style>
+  :root { --primary:#2F6B4F; --deep:#1F4A36; --soft:#DCEBE2; --ink:#222222; --surface:#FAF8F3; --card:#FFFFFF;
+          --caramel:#D4935A; --muted:#5B6B78; --line:#B7C2CB; --track:#E6EAEE; }
+  * { box-sizing: border-box; }
+  html { background: var(--surface); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; color: var(--ink); background: var(--surface); overflow-wrap: anywhere;
+         font: 400 1.0625rem/1.8 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; }
+  main, footer { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+  a { color: var(--primary); text-underline-offset: .2em; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--caramel); outline-offset: 3px; border-radius: 8px; }
+  img { display: block; max-width: 100%; height: auto; }
+  h1, h2, h3 { line-height: 1.4; margin: 0; text-wrap: balance; }
+  p { margin: 0 0 1rem; max-width: 40em; }
+
+  .hero { display: grid; gap: 2rem; padding: 2.5rem 0 3rem; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+  .brand img { width: 72px; height: 72px; border-radius: 18px; }
+  h1 { font-size: clamp(1.75rem, 6vw, 2.5rem); font-weight: 700; }
+  h1 span { display: block; font-size: .56em; font-weight: 500; color: var(--primary); }
+  .lead { font-size: 1.125rem; }
+  .button { display: inline-flex; align-items: center; min-height: 52px; padding: .5rem 1.75rem; border-radius: 999px;
+            background: var(--primary); color: #fff; font-weight: 700; text-decoration: none; }
+  .button:hover { background: var(--deep); }
+  .note { color: var(--muted); font-size: .9375rem; margin: .75rem 0 0; }
+  .hero-shot img { width: min(100%, 270px); margin: 0 auto; }
+  .shot { border: 1px solid var(--line); border-radius: 20px; background: var(--card); }
+
+  section { padding: 2.25rem 0; border-top: 1px solid var(--track); }
+  h2 { font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+  h3 { font-size: 1.125rem; font-weight: 700; margin: 0 0 .25rem; }
+
+  dl.facts { display: grid; grid-template-columns: max-content 1fr; margin: 0; }
+  .facts dt, .facts dd { margin: 0; padding: .6rem 0; border-bottom: 1px solid var(--track); }
+  .facts dt:last-of-type, .facts dd:last-of-type { border-bottom: 0; }
+  .facts dt { color: var(--muted); padding-right: 1.5rem; }
+
+  ol.paper { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; margin: 0 0 1.25rem; padding: 0; max-width: 40rem; }
+  .paper li { background: var(--soft); color: var(--deep); border: 1.5px solid var(--primary); border-radius: 12px;
+              text-align: center; padding: .4rem 0; font-weight: 700; line-height: 1.4; }
+  .paper small { display: block; font-weight: 500; font-size: .8125rem; }
+
+  table { border-collapse: collapse; width: 100%; max-width: 46rem; background: var(--card); border-radius: 12px; }
+  th, td { text-align: left; vertical-align: top; padding: .65rem .9rem; border-bottom: 1px solid var(--track); }
+  thead th { color: var(--muted); font-weight: 500; font-size: .9375rem; }
+  tbody th { white-space: nowrap; font-weight: 700; }
+
+  .features { display: grid; gap: 1.5rem 2.5rem; }
+  .features p { margin: 0; }
+  .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+  figure { margin: 0; }
+  figcaption { color: var(--muted); font-size: .9375rem; line-height: 1.6; margin-top: .5rem; }
+
+  .faq h3 { margin-top: 1.25rem; }
+  .faq p { margin: 0; }
+  footer { border-top: 1px solid var(--track); padding-top: 1.5rem; padding-bottom: 3rem; color: var(--muted); font-size: .9375rem; }
+  footer p { margin: 0 0 .5rem; }
+
+  @media (min-width: 46rem) {
+    .hero { grid-template-columns: 1fr 290px; padding: 4rem 0; }
+    .features { grid-template-columns: 1fr 1fr; }
+    ol.paper { grid-template-columns: repeat(10, 1fr); max-width: none; }
+  }
+  @media (max-width: 34rem) {
+    .shots { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div>
+      <div class="brand"><img src="/images/icon-192.png" width="72" height="72" alt="">
+        <h1>牧題 MuTi <span>職安乙級術科題庫 App</span></h1></div>
+      <p class="lead">牧題 MuTi 是給準備「職業安全衛生管理乙級技術士技能檢定」（俗稱乙安、乙勞、勞安）術科的考生練習用的 Android App。模擬考場的題型與作答方式，考前先把題型和工具摸熟。</p>
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.muti.examprep&amp;hl=zh-TW">到 Google Play 下載</a>
+      <p class="note">免費下載，含廣告。需要 Android 12 以上。</p>
+    </div>
+    <div class="hero-shot"><img class="shot" src="/images/exam-calculator.webp" width="540" height="960" alt="牧題模擬考的計算題畫面，上面開著計算機，右上角顯示剩餘時間與已作答題數"></div>
+  </header>
+
+  <section>
+    <h2>基本資料</h2>
+    <dl class="facts">
+      <dt>適合誰</dt><dd>準備職業安全衛生管理乙級（職安乙級）術科的考生</dd>
+      <dt>考試範圍</dt><dd>目前只有術科，學科還沒有</dd>
+      <dt>手機</dt><dd>Android 12 以上；沒有 iPhone 版</dd>
+      <dt>費用</dt><dd>免費，沒有付費項目，含廣告</dd>
+      <dt>帳號</dt><dd>不用註冊</dd>
+      <dt>網路</dt><dd>題庫存在手機裡，作答、判分與計時都不需要網路；題目有更新時會自動下載</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>模擬考怎麼進行</h2>
+    <ol class="paper" aria-label="模擬考共 10 大題，每大題 10 分">
+      <li>1<small>10 分</small></li><li>2<small>10 分</small></li><li>3<small>10 分</small></li><li>4<small>10 分</small></li><li>5<small>10 分</small></li>
+      <li>6<small>10 分</small></li><li>7<small>10 分</small></li><li>8<small>10 分</small></li><li>9<small>10 分</small></li><li>10<small>10 分</small></li>
+    </ol>
+    <p>一份模擬考有 10 大題，每大題 10 分，滿分 100 分，60 分以上及格。作答時間 100 分鐘，時間到自動交卷。</p>
+    <p>離開作答畫面時計時會暫停，回來接著算，暫停次數記在成績上。交卷後看得到各大題的得分與每一題的解析。</p>
+  </section>
+
+  <section>
+    <h2>八種題型與給分方式</h2>
+    <table>
+      <thead><tr><th scope="col">題型</th><th scope="col">給分方式</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">是非題</th><td>答對給分</td></tr>
+        <tr><th scope="row">單選題</th><td>答對給分</td></tr>
+        <tr><th scope="row">複選題</th><td>全對才給分，答錯不倒扣</td></tr>
+        <tr><th scope="row">填充題</th><td>一格一格給分</td></tr>
+        <tr><th scope="row">計算題</th><td>輸入數字，在容許誤差內就給分</td></tr>
+        <tr><th scope="row">配合題</th><td>一格一格給分</td></tr>
+        <tr><th scope="row">排序題</th><td>全對才給分</td></tr>
+        <tr><th scope="row">連連看</th><td>一條線一條線給分</td></tr>
+      </tbody>
+    </table>
+    <p class="note">這是牧題的判分方式，盡量擬真考場的規則；實際規定以技能檢定中心的公告為準。</p>
+  </section>
+
+  <section>
+    <h2>練習時用得到的</h2>
+    <div class="features">
+      <div><h3>小考</h3><p>一輪 10 分，交卷馬上看到對錯與解析。看完解析可以把錯的題再測一次。</p></div>
+      <div><h3>錯題本</h3><p>答錯的題自動收進來、依章節整理。之後抽題時，答錯的題會比較常出現。</p></div>
+      <div><h3>計算機與小畫家</h3><p>作答時可以打開。計算機的按鍵排列盡量擬真考場（考場計算機的暫存功能目前沒有），小畫家可以寫算式、畫圖。</p></div>
+      <div><h3>解析與法規依據</h3><p>解析列出依據的法規名稱與條號，計算題附算式。</p></div>
+      <div><h3>新手教學</h3><p>第一次使用可以先走教學小考與教學模擬考，熟悉操作。</p></div>
+      <div><h3>回報此題</h3><p>題目有問題時，按題目上的旗子，附上截圖寄給我們。</p></div>
+    </div>
+    <div class="shots">
+      <figure><img class="shot" src="/images/quiz-answer.webp" width="540" height="960" loading="lazy" alt="牧題小考的作答畫面：是非題與配合題"><figcaption>小考作答：是非題與配合題</figcaption></figure>
+      <figure><img class="shot" src="/images/quiz-explain.webp" width="540" height="960" loading="lazy" alt="牧題小考交卷後的解析：每一題的對錯與依據的法規"><figcaption>交卷後的解析與法規依據</figcaption></figure>
+      <figure><img class="shot" src="/images/exam-paint.webp" width="540" height="960" loading="lazy" alt="牧題模擬考作答時打開小畫家，上方顯示剩餘時間與已作答題數"><figcaption>模擬考作答時打開小畫家</figcaption></figure>
+      <figure><img class="shot" src="/images/exam-result.webp" width="540" height="960" loading="lazy" alt="牧題模擬考交卷後的成績：總分與各大題的得分"><figcaption>模擬考成績與各大題得分</figcaption></figure>
+    </div>
+    <p class="note">畫面取自 App 裡的新手教學。</p>
+  </section>
+
+  <section class="faq">
+    <h2>常見問題</h2>
+    <h3>乙安、乙勞、勞安，和職安乙級是同一張證照嗎？</h3>
+    <p>乙安、乙勞就是「職業安全衛生管理乙級技術士」的俗稱。勞安是早期的說法，現在多半叫職安；考乙級的人說的勞安，通常也是這一張。「乙種職業安全衛生業務主管」是另一種資格，牧題沒有那一種的題目。</p>
+    <h3>牧題是官方的 App 嗎？</h3>
+    <p>不是。牧題是個人開發的練習工具，不代表勞動部、技能檢定中心或任何政府機關。</p>
+    <h3>真的不用錢嗎？</h3>
+    <p>不用。App 沒有付費項目，畫面上會有廣告。開始小考與模擬考會用到 App 裡的點數「丹飯」，每天簽到可以換。</p>
+    <h3>有學科的題目嗎？</h3>
+    <p>還沒有，目前只有術科。</p>
+    <h3>計算機算出來的和考場一樣嗎？</h3>
+    <p>牧題照一般計算機的算法，少數按法和考場不同，新手教學會說明。</p>
+  </section>
+
+  <section>
+    <h2>聲明與資料來源</h2>
+    <p>本 App 為個人開發的練習工具，非官方 App，不代表勞動部、勞動部勞動力發展署技能檢定中心或任何政府機關，也未獲其授權。實際的考試規定、題型與作答方式，以技能檢定中心的公告為準。</p>
+    <p>題目依技能檢定的考試範圍與相關法規整理。法規可能修正，條文以全國法規資料庫的最新版本為準。</p>
+    <p>考試資訊：<a href="https://www.wdasec.gov.tw/Content_List.aspx?n=C5944E4886CBFDCF">技能檢定中心〈檢定試題與參考資料〉</a><br>
+       法規條文：<a href="https://law.moj.gov.tw">法務部全國法規資料庫</a></p>
+  </section>
+</main>
+<footer>
+  <p>聯絡我們：<a href="mailto:mutiexamd1130@gmail.com">mutiexamd1130@gmail.com</a></p>
+  <p><a href="/muti-privacy/">隱私權政策</a></p>
+  <p>最後更新：<time datetime="2026-12-25">2026 年 12 月 25 日</time></p>
+  <p>Google Play 是 Google LLC 的商標。</p>
+</footer>
+</body>
+</html>
