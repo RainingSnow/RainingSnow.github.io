@@ -43,6 +43,9 @@
   .button { display: inline-flex; align-items: center; min-height: 52px; padding: .5rem 1.75rem; border-radius: 999px;
             background: var(--primary); color: #fff; font-weight: 700; text-decoration: none; }
   .button:hover { background: var(--deep); }
+  .buttons { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .button.secondary { background: var(--card); color: var(--ink); border: 1.5px solid var(--muted); }
+  .button.secondary:hover { background: var(--track); }
   .note { color: var(--muted); font-size: .9375rem; margin: .75rem 0 0; }
   .hero-shot img { width: min(100%, 270px); margin: 0 auto; }
   .shot { border: 1px solid var(--line); border-radius: 20px; background: var(--card); }
@@ -94,8 +97,11 @@
       <div class="brand"><img src="/images/icon-192.png" width="72" height="72" alt="">
         <h1>牧題 MuTi <span>職安乙級術科題庫 App</span></h1></div>
       <p class="lead">牧題 MuTi 是給準備「職業安全衛生管理乙級技術士技能檢定」（俗稱乙安、乙勞、勞安）術科的考生練習用的 Android App。模擬考場的題型與作答方式，考前先把題型和工具摸熟。</p>
-      <a class="button" href="https://play.google.com/store/apps/details?id=com.muti.examprep&amp;hl=zh-TW">到 Google Play 下載</a>
-      <p class="note">免費下載，含廣告。需要 Android 12 以上。</p>
+      <div class="buttons">
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.muti.examprep&amp;hl=zh-TW">到 Google Play 下載</a>
+        <a class="button secondary" href="https://docs.google.com/forms/d/e/1FAIpQLScBMNvUnxXctcR-zEtfUenow7_M5VsD7986ygluFb_tMbDFfQ/viewform">想要 iPhone 版</a>
+      </div>
+      <p class="note">免費下載，含廣告。需要 Android 12 以上。目前沒有 iPhone 版，想要的話請按上面的按鈕告訴我們。</p>
     </div>
     <div class="hero-shot"><img class="shot" src="/images/exam-calculator.webp" width="540" height="960" alt="牧題模擬考的計算題畫面，上面開著計算機，右上角顯示剩餘時間與已作答題數"></div>
   </header>
@@ -105,7 +111,7 @@
     <dl class="facts">
       <dt>適合誰</dt><dd>準備職業安全衛生管理乙級（職安乙級）術科的考生</dd>
       <dt>考試範圍</dt><dd>目前只有術科，學科還沒有</dd>
-      <dt>手機</dt><dd>Android 12 以上；沒有 iPhone 版</dd>
+      <dt>手機</dt><dd>Android 12 以上；還沒有 iPhone 版（<a href="https://docs.google.com/forms/d/e/1FAIpQLScBMNvUnxXctcR-zEtfUenow7_M5VsD7986ygluFb_tMbDFfQ/viewform">想要請告訴我們</a>）</dd>
       <dt>費用</dt><dd>免費，沒有付費項目，含廣告</dd>
       <dt>帳號</dt><dd>不用註冊</dd>
       <dt>網路</dt><dd>題庫存在手機裡，作答、判分與計時都不需要網路；題目有更新時會自動下載</dd>
@@ -167,6 +173,8 @@
     <p>不是。牧題是個人開發的練習工具，不代表勞動部、技能檢定中心或任何政府機關。</p>
     <h3>真的不用錢嗎？</h3>
     <p>不用。App 沒有付費項目，畫面上會有廣告。開始小考與模擬考會用到 App 裡的點數「丹飯」，每天簽到可以換。</p>
+    <h3>會有 iPhone 版嗎？</h3>
+    <p>還沒決定。我們想先知道有多少人需要，請<a href="https://docs.google.com/forms/d/e/1FAIpQLScBMNvUnxXctcR-zEtfUenow7_M5VsD7986ygluFb_tMbDFfQ/viewform">填這份兩題的表單</a>，不用留姓名或信箱。</p>
     <h3>有學科的題目嗎？</h3>
     <p>還沒有，目前只有術科。</p>
     <h3>計算機算出來的和考場一樣嗎？</h3>
@@ -184,7 +192,7 @@
 <footer>
   <p>聯絡我們：<a href="mailto:mutiexamd1130@gmail.com">mutiexamd1130@gmail.com</a></p>
   <p><a href="/muti-privacy/">隱私權政策</a></p>
-  <p>最後更新：<time datetime="2026-12-25">2026 年 12 月 25 日</time></p>
+  <p>最後更新：<time datetime="2027-01-02">2027 年 1 月 2 日</time></p>
   <p>Google Play 是 Google LLC 的商標。</p>
 </footer>
 </body>
